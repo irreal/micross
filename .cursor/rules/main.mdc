@@ -1,0 +1,17 @@
+---
+alwaysApply: true
+---
+
+# Main rules
+
+This is a game created using the Phaser game engine and typescript.
+
+Only include comments if the code is extremely obscure, otherwise comments are not needed.
+
+When removing code, delete it instead of commenting out.
+
+Keep your descriptions and conclusions extremely short. I am carefully monitoring and following along, no need to repeat yourself.
+
+When loading new assets, always load them inside the preloader scene, to be used elsewhere in the game.
+
+Do not read and recreate entire files if not needed, focus on the part of the file that needs to change and use the provided tools to grep/replace/update just the parts needed
